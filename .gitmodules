@@ -5,7 +5,7 @@
 [submodule "infra"]
 	path = infra
 	url = https://github.com/MiguelRodo/infra
-	branch = *release
+	branch = v0.0.1
 [submodule "renvvv"]
 	path = renvvv
 	url = https://github.com/MiguelRodo/renvvv
@@ -13,4 +13,4 @@
 [submodule "repos"]
 	path = repos
 	url = https://github.com/MiguelRodo/repos
-	branch = *release
+	branch = v2.10.0
