@@ -5,8 +5,8 @@
 [submodule "projr"]
 	path = projr
 	url = https://github.com/SATVILab/projr
-	branch = *release
+	branch = v0.4.1
 [submodule "renvvv"]
 	path = renvvv
 	url = https://github.com/MiguelRodo/renvvv
-	branch = *release
+	branch = v0.4.0
