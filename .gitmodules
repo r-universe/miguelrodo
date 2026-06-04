@@ -1,5 +1,12 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/miguelrodo/miguelrodo.r-universe.dev
 	branch = HEAD
+[submodule "projr"]
+	path = projr
+	url = https://github.com/SATVILab/projr
+	branch = *release
+[submodule "renvvv"]
+	path = renvvv
+	url = https://github.com/MiguelRodo/renvvv
+	branch = *release
