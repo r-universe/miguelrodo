@@ -2,9 +2,5 @@
   {
     "package": "renvvv",
     "releasetag": true
-  },
-  {
-    "package": "projr",
-    "releasetag": true
   }
 ]
