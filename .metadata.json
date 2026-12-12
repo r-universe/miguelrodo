@@ -2,5 +2,13 @@
   {
     "package": "renvvv",
     "releasetag": true
+  },
+  {
+    "package": "infra",
+    "releasetag": true
+  },
+  {
+    "package": "repos",
+    "releasetag": true
   }
 ]

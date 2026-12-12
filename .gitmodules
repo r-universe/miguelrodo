@@ -2,7 +2,15 @@
 	path = .registry
 	url = https://github.com/miguelrodo/miguelrodo.r-universe.dev
 	branch = HEAD
+[submodule "infra"]
+	path = infra
+	url = https://github.com/MiguelRodo/infra
+	branch = *release
 [submodule "renvvv"]
 	path = renvvv
 	url = https://github.com/MiguelRodo/renvvv
 	branch = v0.9.0
+[submodule "repos"]
+	path = repos
+	url = https://github.com/MiguelRodo/repos
+	branch = *release
