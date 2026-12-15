@@ -9,4 +9,4 @@
 [submodule "renvvv"]
 	path = renvvv
 	url = https://github.com/MiguelRodo/renvvv
-	branch = v0.14.0
+	branch = v0.15.0
